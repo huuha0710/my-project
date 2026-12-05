@@ -1,0 +1,14 @@
+﻿name: Task (giao cho Copilot)
+description: Task do Claude soạn, Copilot coding agent thực hiện
+body:
+  - type: textarea
+    id: goal
+    attributes: {label: Mục tiêu, description: Cần làm gì và vì sao}
+    validations: {required: true}
+  - type: textarea
+    id: ac
+    attributes: {label: Tiêu chí hoàn thành, description: "Danh sách - [ ] kiểm tra được"}
+    validations: {required: true}
+  - type: textarea
+    id: files
+    attributes: {label: File/khu vực liên quan}
